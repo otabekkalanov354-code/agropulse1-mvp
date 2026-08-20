@@ -1,5 +1,8 @@
 # AgroPulse MVP Demo
 
+**Live demo:** https://agropulse1-mvp.vercel.app
+
+Closed-loop heat/cold energy management demo for greenhouse + cold-store clusters.
 Closed-loop heat/cold energy management demo for greenhouse + cold-store clusters.
 
 ## Quick start
